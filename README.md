@@ -44,6 +44,10 @@ GSoC '25 · Currently at Workllm · previously at Talksign · Open to new roles.
 
 **[Crew](https://github.com/adilkadivala/crew)** : Crew is an cli based multi-agent project, created using langchain, user will chat with the main agent and then main agent will create sub-agent based on the given prompt, 
 
+**[Woodash](https://github.com/adilkadivala/woodash)** : Woodash is a WooCommerce hosting with a team MCP gateway. An admin registers MCP servers once in the dashboard. Every team member then reaches all of them through one MCP endpoint with their own API key, and through a chat agent in the dashboard. Everything runs in Kubernetes from one Helm chart; local (Kind) and VPS (k3s) differ only in values files.
+
+
+
 ## experience
 
 - **[workllm](https://workllm.io)** — Software engineer · May 2026 - Current · Full time · remote  

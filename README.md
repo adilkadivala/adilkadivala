@@ -40,12 +40,15 @@ GSoC '25 · Currently at Workllm · previously at Talksign · Open to new roles.
 
 ## Projects
 
-**[Kitty](https://github.com/adilkadivala/kitty)** : Kitty is an agent build from scratch with langchain, will stay with you in your slack and can chat and talk, it'll help to your notion, can create a page, edit and retrieve data foryou in slack, getting mail, drafting and sending, as well can book a call and see your scheduled call as well  
-
-**[Crew](https://github.com/adilkadivala/crew)** : Crew is an cli based multi-agent project, created using langchain, user will chat with the main agent and then main agent will create sub-agent based on the given prompt, 
-
-**[Woodash](https://github.com/adilkadivala/woodash)** : Woodash is a WooCommerce hosting with a team MCP gateway. An admin registers MCP servers once in the dashboard. Every team member then reaches all of them through one MCP endpoint with their own API key, and through a chat agent in the dashboard. Everything runs in Kubernetes from one Helm chart; local (Kind) and VPS (k3s) differ only in values files.
-
+**[Bridle](https://github.com/adilkadivala/bridle)** — agent runtime: sandbox, permissions, budgets, tracing  
+**[JudgeBench](https://github.com/adilkadivala/judgebench)** — LLM evals that block bad releases  
+**[Watchman](https://github.com/adilkadivala/watchman)** — support agent, human approves refunds  
+**[Switchyard](https://github.com/adilkadivala/switchyard)** — LLM gateway, routes to the cheapest capable model  
+**[TenantVault](https://github.com/adilkadivala/tenantvault)** — multi-tenant RAG with cited answers  
+**[Quorum](https://github.com/adilkadivala/Quorum)** — research agents, cited reports  
+**[Woodash](https://github.com/adilkadivala/woodash)** — runs Shopify + WooCommerce stores from chat  
+**[Kitty](https://github.com/adilkadivala/kitty)** — Slack agent for Notion, Gmail, Calendar, with voice  
+**[Crew](https://github.com/adilkadivala/crew)** — CLI boss agent that spawns sub-agents  
 
 
 ## experience

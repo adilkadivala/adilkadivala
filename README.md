@@ -38,7 +38,7 @@ GSoC '25 · Currently at Workllm · previously at Talksign · Open to new roles.
 **devops** — Docker · CI/CD · GitHub Actions · AWS (EC2, Lambda, S3) · Vercel  
 
 
-## Projects
+## Recent Works 
 
 **[Bridle](https://github.com/adilkadivala/bridle)** — agent runtime: sandbox, permissions, budgets, tracing  
 **[JudgeBench](https://github.com/adilkadivala/judgebench)** — LLM evals that block bad releases  
@@ -53,7 +53,7 @@ GSoC '25 · Currently at Workllm · previously at Talksign · Open to new roles.
 
 ## experience
 
-- **[workllm](https://workllm.io)** — Software engineer · May 2026 - Current · Full time · remote  
+- **[workllm](https://workllm.io)** — Ai engineer · May 2026 - Current · Full time · remote  
 - **[Talksign](https://www.talksign.co)** — Founding Software engineer · Jan 2026 - May 2026 · Full time · remote  
 - **[Google Summer of Code '25](https://www.linkedin.com/posts/adilkadivala_googlesummerofcode2025-gsoc-opensource-activity-7371014846936600576-UvM3?utm_source=share&utm_medium=member_desktop&rcm=ACoAADxA-JsBWBpan9At6QeSz9n3xaEPnUcXC9E)** — Built MyUni for Open Technologies Alliance  
    ↳ 30% API perf improvement · 85% faster deployments · 30+ merged PRs
